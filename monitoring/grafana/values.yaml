@@ -1,0 +1,6 @@
+adminUser: admin
+adminPassword: prom-4-grafana
+service:
+  type: ClusterIP
+persistence:
+  enabled: false

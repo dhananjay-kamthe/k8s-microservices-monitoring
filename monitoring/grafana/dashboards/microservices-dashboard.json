@@ -1,0 +1,31 @@
+{
+  "id": null,
+  "uid": "microservices-sample",
+  "title": "Microservices Overview",
+  "tags": [
+    "microservices",
+    "kubernetes"
+  ],
+  "timezone": "browser",
+  "panels": [
+    {
+      "type": "graph",
+      "title": "CPU Usage (sample)",
+      "targets": [
+        {
+          "expr": "sum(rate(container_cpu_usage_seconds_total[5m])) by (pod)",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "h": 8,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      }
+    }
+  ],
+  "schemaVersion": 30,
+  "version": 1,
+  "refresh": "30s"
+}

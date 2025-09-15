@@ -1,0 +1,20 @@
+replicaCount: 1
+
+image:
+  repository: your-docker-username/microservice1
+  tag: "latest"
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 80
+
+resources: {}
+nodeSelector: {}
+tolerations: []
+affinity: {}
+
+# ingress example
+ingress:
+  enabled: false
+  host: example.local
